@@ -1,3 +1,7 @@
+## See a video demo of our game here:
+
+[Turtle Dash Gameplay Demo](https://www.youtube.com/watch?v=mzr0cwTrRtE)
+
 ## Our User Stories
 
 ```
