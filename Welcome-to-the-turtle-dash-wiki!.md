@@ -1,5 +1,3 @@
-# Welcome to the turtle-dash wiki!
-
 ## Our User Stories
 
 ```
